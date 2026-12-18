@@ -67,6 +67,13 @@ Pattern-based: it reduces risk and does not prove a build safe. Binary and UTF-1
 - **Live demo:** none. It is a command-line tool; `python3 -m guard.scanner samples` is the demonstration.
 - **Not implemented yet:** reading HTTP security headers from a deployed site (today only the `<meta>` CSP tag is checked), scanning binary and UTF-16 files.
 
+## Project documentation
+
+- [Architecture decisions](docs/adr/0001-key-architecture-decisions.md)
+- [Contributing](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Repository brief (PDF)](ai-native-deploy-guard-dec-2026.pdf)
+
 ## Contact
 
 contact@digitalprojects.dev <!-- guard:allow -->
