@@ -24,6 +24,22 @@ flowchart LR
   S -->|clean| D["Deploy may proceed"]
 ```
 
+## Local Quick Demo
+
+**Project type:** a command-line tool (no website, no server). One command scans the bundled sample build, which is already hardened:
+
+```bash
+python3 -m guard.scanner samples
+```
+
+Expected output, with exit code 0:
+
+```text
+PASS: no findings from the enabled rules.
+```
+
+When a rule matches, the output lists `[RULE] file:line` for each finding (never the matched value), ends with `BLOCKED: N finding(s).` and the exit code is 1, which fails a CI job. Requires Python 3.11+.
+
 ## Run and verify locally
 
 Requires Python 3.11+. No API keys or cloud account needed.
