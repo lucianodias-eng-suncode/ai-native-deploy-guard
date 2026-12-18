@@ -6,6 +6,8 @@
 
 Part of the [engineering portfolio index](https://github.com/lucianodias-eng-suncode/suncode-portfolio). This repository is self-contained. Tested in CI on Linux, macOS and Windows, on Python 3.13 and 3.14.
 
+> Quick guide in English, French, Portuguese and Luxembourgish: [Markdown](docs/ai-native-deploy-guard-overview.md) · [PDF](docs/ai-native-deploy-guard-overview.pdf)
+
 ## Overview
 
 - **Problem:** fast, AI-assisted delivery makes it easy to ship an API key, an e-mail address or a Brazilian CPF in a build, or to deploy a page without a Content Security Policy.
