@@ -1,27 +1,20 @@
 # AI-Native Deploy Guard
 
-[![CI](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml)
+**A dependency-free pre-deployment gate that fails the build when it finds secrets, personal data or weak web-security settings. Python, GitHub Actions.**
 
-Part of the [engineering portfolio index](https://github.com/lucianodias-eng-suncode/suncode-portfolio). This repository is self-contained.
+[![CI](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![python](https://img.shields.io/badge/python-%E2%89%A53.11-3776ab) ![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 
-A dependency-free **pre-deployment gate** for fast, AI-assisted delivery: it blocks the build when it finds secrets, personal data or weak web-security settings.
+Part of the [engineering portfolio index](https://github.com/lucianodias-eng-suncode/suncode-portfolio). This repository is self-contained. Tested in CI on Linux, macOS and Windows, on Python 3.13 and 3.14.
 
-Tested in CI on Linux, macOS and Windows.
+## Overview
 
-## Verify in two minutes
+- **Problem:** fast, AI-assisted delivery makes it easy to ship an API key, an e-mail address or a Brazilian CPF in a build, or to deploy a page without a Content Security Policy.
+- **Solution:** a scanner that runs in CI and exits with an error when a rule matches, so the deploy does not proceed.
+- **Evidence, not claims:** the gate scans its own repository in CI, and a `samples/` build shows the web-hardening checks. CPF numbers are validated by check digit, not only by pattern.
 
-```bash
-git clone https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard && cd ai-native-deploy-guard
-python3 -m unittest discover -s tests -t . && python3 -m guard.scanner samples
-```
+## Architecture and stack
 
-No API keys or cloud account needed.
-
-| Claim | Evidence |
-|---|---|
-| Secrets are caught in dotfiles | [`tests/test_scanner.py`](tests/test_scanner.py): `test_secret_in_dotenv` |
-| CPF is checksum-validated | same file: `test_cpf_checksum` |
-| The gate checks its own repository | [`.github/workflows/ci.yml`](.github/workflows/ci.yml): last step |
+Pure Python standard library: `guard/scanner.py` walks text files, applies line rules (secrets, e-mail, CPF, dynamic `eval`) and HTML rules (CSP meta tag, external scripts without Subresource Integrity).
 
 ```mermaid
 flowchart LR
@@ -31,12 +24,38 @@ flowchart LR
   S -->|clean| D["Deploy may proceed"]
 ```
 
-## Run it
+## Local Quick Demo
+
+**Project type:** a command-line tool (no website, no server). One command scans the bundled sample build, which is already hardened:
 
 ```bash
-python3 -m guard.scanner path/to/build
-python3 -m unittest discover -s tests -t .
+python3 -m guard.scanner samples
 ```
+
+Expected output, with exit code 0:
+
+```text
+PASS: no findings from the enabled rules.
+```
+
+When a rule matches, the output lists `[RULE] file:line` for each finding (never the matched value), ends with `BLOCKED: N finding(s).` and the exit code is 1, which fails a CI job. Requires Python 3.11+.
+
+## Run and verify locally
+
+Requires Python 3.11+. No API keys or cloud account needed.
+
+```bash
+git clone https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard && cd ai-native-deploy-guard
+python3 -m unittest discover -s tests -t .
+python3 -m guard.scanner samples            # the sample build
+python3 -m guard.scanner path/to/build      # your own build
+```
+
+| Claim | Evidence |
+|---|---|
+| Secrets are caught in dotfiles | [`tests/test_scanner.py`](tests/test_scanner.py): `test_secret_in_dotenv` |
+| CPF is checksum-validated | same file: `test_cpf_checksum` |
+| The gate checks its own repository | [`.github/workflows/ci.yml`](.github/workflows/ci.yml): last steps |
 
 ## Rules
 
@@ -49,9 +68,27 @@ python3 -m unittest discover -s tests -t .
 
 Reviewed false positives are accepted with `guard:allow` on the same line, or `--allow-email`.
 
+Reviewed false positives are accepted with `guard:allow` on the same line, or `--allow-email`.
+
+## Security and governance
+
+The scanner only reads files: it does not rewrite them, strip metadata or set HTTP headers (see `samples/_headers` for headers to deploy). Keep GitHub secret scanning enabled as a second layer.
+
 ## Limits
 
-Pattern-based: it reduces risk and does not prove a build safe. Binary and UTF-16 files are skipped. The CSP check reads the `<meta>` tag, not server headers. Requires Python 3.11+. It does not rewrite files, strip metadata or set HTTP headers (see `samples/_headers` for headers to deploy). Keep GitHub secret scanning enabled as a second layer.
+Pattern-based: it reduces risk and does not prove a build safe. Binary and UTF-16 files are skipped. The CSP check reads the `<meta>` tag, not server headers. Requires Python 3.11+. It does not rewrite files, strip metadata or set HTTP headers (see `samples/_headers` for headers to deploy).
+
+## Demo and next steps
+
+- **Live demo:** none. It is a command-line tool; `python3 -m guard.scanner samples` is the demonstration.
+- **Not implemented yet:** reading HTTP security headers from a deployed site (today only the `<meta>` CSP tag is checked), scanning binary and UTF-16 files.
+
+## Project documentation
+
+- [Architecture decisions](docs/adr/0001-key-architecture-decisions.md)
+- [Contributing](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Repository brief (PDF)](ai-native-deploy-guard-dec-2026.pdf)
 
 ## Contact
 
