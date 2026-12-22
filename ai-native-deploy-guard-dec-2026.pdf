@@ -1,0 +1,312 @@
+%PDF-1.4
+%¿÷¢þ
+1 0 obj
+<< /PageMode /UseNone /Pages 3 0 R /Type /Catalog >>
+endobj
+2 0 obj
+<< /Author (L.G.D. / SUN CODE .dev Solutions) /CreationDate (D:20000101000000+00'00') /Creator (L.G.D. / SUN CODE .dev Solutions) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (L.G.D. / SUN CODE .dev Solutions) /Subject (AI-Native Deploy Guard: repository brief) /Title (AI-Native Deploy Guard repository brief) /Trapped /False >>
+endobj
+3 0 obj
+<< /Count 1 /Kids [ 4 0 R ] /Type /Pages >>
+endobj
+4 0 obj
+<< /Contents 5 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 3 0 R /Resources << /Font 6 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] >> /Rotate 0 /Trans << >> /Type /Page >>
+endobj
+5 0 obj
+<< /Length 6247 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 772.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 -3 Tm /F2 15 Tf 12 TL (AI-Native Deploy Guard: repository brief) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 751.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1 Tm /F2 11 Tf 12 TL (Links) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 736.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (Live:) Tj /F1 9.5 Tf ( none \(a command-line tool; scanning the samples folder is the demonstration\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 723.8661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (Repository:) Tj /F1 9.5 Tf ( https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 711.3661 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (CI:) Tj /F1 9.5 Tf ( https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 686.3661 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F2 9.5 Tf 0 0 0 rg (Zip:) Tj /F1 9.5 Tf ( https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/releases/latest/download/ai-native-depl) Tj  T* (oy-guard.zip) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 665.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1 Tm /F2 11 Tf 12 TL (Pain) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 637.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15.5 Tm /F1 9.5 Tf 12.5 TL (Fast, automated delivery makes it easy to ship an API key, an e-mail address or a Brazilian CPF in a build, or to) Tj T* (deploy a page without a Content Security Policy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 616.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1 Tm /F2 11 Tf 12 TL (Solution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 588.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15.5 Tm /F1 9.5 Tf 12.5 TL (A dependency-free scanner that runs in CI and exits with an error when a rule matches, so the deploy does not) Tj T* (proceed. It reports the rule, file and line, never the matched value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 567.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1 Tm /F2 11 Tf 12 TL (Pitch \(30 seconds\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 539.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15.5 Tm /F1 9.5 Tf 12.5 TL (AI-Native Deploy Guard: a pre-deployment gate in one Python file. It blocks the build on secrets, personal data) Tj T* (and weak web-security settings, and it gates its own repository in CI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 518.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1 Tm /F2 11 Tf 12 TL (Interviewer questions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 502.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.5 Tf 12.5 TL (Why pattern-based?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 490.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (It is fast and auditable. It reduces risk and does not prove a build safe.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 474.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.5 Tf 12.5 TL (How is a CPF validated?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 462.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (By check digits, not only by pattern; numbers of one repeated digit are rejected.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 446.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.5 Tf 12.5 TL (How are false positives handled?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 434.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (guard:allow on the same line, or --allow-email for a named address. Nothing is ignored silently.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 418.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.5 Tf 12.5 TL (Does it check server headers?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 406.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (No. The CSP check reads the meta tag only. samples/_headers shows headers to deploy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 390.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.5 Tf 12.5 TL (Does it modify files?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 378.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (No. It only reads and reports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 357.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1 Tm /F2 11 Tf 12 TL (Audit pitch) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 341.8661 cm
+q
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 9.5 Tf 12.5 TL (Rules: secret formats, e-mail, CPF, dynamic code evaluation, CSP meta tag, Subresource Integrity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 329.3661 cm
+q
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 3 Tm /F1 9.5 Tf 12.5 TL (Exit code 1 on findings, 2 when the target is missing, 0 when clean.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 304.3661 cm
+q
+BT 1 0 0 1 0 15.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 15.5 Tm /F1 9.5 Tf 12.5 TL -0.126043 Tw (CI: tests, then the repository and samples/ are scanned, on Linux, macOS and Windows with Python 3.13 and) Tj T* 0 Tw (3.14.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 279.3661 cm
+q
+BT 1 0 0 1 0 15.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (-) Tj ET
+0 0 0 rg
+BT 1 0 0 1 10 15.5 Tm /F1 9.5 Tf 12.5 TL (Known limits: binary and UTF-16 files are skipped; a compressed file without NUL bytes can give a) Tj T* (coincidental match.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 258.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1 Tm /F2 11 Tf 12 TL (Commands) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 242.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.5 Tf 12.5 TL (Run all tests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 231.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 8 2.5 Tm /F3 8.5 Tf 11 TL (python3 -m unittest discover -s tests -t .) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 219.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Where: Terminal or Codespaces \(Python 3.11 or newer\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 203.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.5 Tf 12.5 TL (Scan the sample build) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 192.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 8 2.5 Tm /F3 8.5 Tf 11 TL (python3 -m guard.scanner samples) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 180.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Where: Terminal, from the repository folder) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 164.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 9.5 Tf 12.5 TL (Scan your own build) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 153.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 8 2.5 Tm /F3 8.5 Tf 11 TL (python3 -m guard.scanner path/to/build) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 141.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Where: Terminal; add --allow-email for a reviewed address) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+6 0 obj
+<< /F1 7 0 R /F2 8 0 R /F3 9 0 R >>
+endobj
+7 0 obj
+<< /BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font >>
+endobj
+8 0 obj
+<< /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font >>
+endobj
+9 0 obj
+<< /BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000441 00000 n 
+0000000500 00000 n 
+0000000699 00000 n 
+0000006997 00000 n 
+0000007048 00000 n 
+0000007155 00000 n 
+0000007267 00000 n 
+trailer << /Info 2 0 R /Root 1 0 R /Size 10 /ID [<ad8a1f18bd4ccd328a3de1db1672c0e7><31415926535897932384626433832795>] >>
+startxref
+7372
+%%EOF
