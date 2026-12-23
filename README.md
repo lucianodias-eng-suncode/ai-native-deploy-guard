@@ -72,15 +72,13 @@ python3 -m guard.scanner path/to/build      # your own build
 
 Reviewed false positives are accepted with `guard:allow` on the same line, or `--allow-email`.
 
-Reviewed false positives are accepted with `guard:allow` on the same line, or `--allow-email`.
-
 ## Security and governance
 
 The scanner only reads files: it does not rewrite them, strip metadata or set HTTP headers (see `samples/_headers` for headers to deploy). Keep GitHub secret scanning enabled as a second layer.
 
 ## Limits
 
-Pattern-based: it reduces risk and does not prove a build safe. Binary and UTF-16 files are skipped. The CSP check reads the `<meta>` tag, not server headers. Requires Python 3.11+. It does not rewrite files, strip metadata or set HTTP headers (see `samples/_headers` for headers to deploy).
+Pattern-based: it reduces risk and does not prove a build safe. Binary and UTF-16 files are skipped. The CSP check reads the `<meta>` tag, not server headers.
 
 ## Demo and next steps
 
