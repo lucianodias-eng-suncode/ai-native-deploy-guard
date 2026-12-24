@@ -1,12 +1,14 @@
 # AI-Native Deploy Guard
 
+**Documents, English · Português · Français:** [Project brief](ai-native-deploy-guard-dec-2026.pdf) · [User manual](docs/ai-native-deploy-guard-manual-dec-2026.pdf) · [Quick guide](docs/ai-native-deploy-guard-quick-guide-dec-2026.pdf)
+
 **A dependency-free pre-deployment gate that fails the build when it finds secrets, personal data or weak web-security settings. Python, GitHub Actions.**
 
 [![CI](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/ai-native-deploy-guard/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) ![python](https://img.shields.io/badge/python-%E2%89%A53.11-3776ab) ![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 
 Part of the [engineering portfolio index](https://github.com/lucianodias-eng-suncode/suncode-portfolio). This repository is self-contained. Tested in CI on Linux, macOS and Windows, on Python 3.13 and 3.14.
 
-> Quick guide: [Markdown](docs/ai-native-deploy-guard-overview.md) · [PDF](docs/ai-native-deploy-guard-overview.pdf)
+> Quick guide: [Markdown](docs/ai-native-deploy-guard-overview.md)
 
 **User guide:** [English](docs/USER-GUIDE.md)
 
@@ -92,7 +94,6 @@ Pattern-based: it reduces risk and does not prove a build safe. Binary and UTF-1
 - [Architecture decisions](docs/adr/0001-key-architecture-decisions.md)
 - [Contributing](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Security policy](SECURITY.md)
-- [Repository brief (PDF)](ai-native-deploy-guard-dec-2026.pdf)
 
 ## Contact
 
